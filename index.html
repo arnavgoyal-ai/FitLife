@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitLife - Home</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5ed;
+            color: #171717;
+        }
+
+        header {
+            background-color: #171717;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #c4ff4d;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c4ff4d;
+        }
+
+        .hero {
+            background-color: #c4ff4d;
+            padding: 80px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-text {
+            width: 50%;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            line-height: 1;
+        }
+
+        .hero h1 span {
+            color: #7551e9;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .hero img {
+            width: 43%;
+            height: 330px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 5px solid black;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #171717;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #7551e9;
+        }
+
+        .tagline {
+            background-color: #171717;
+            color: #c4ff4d;
+            text-align: center;
+            padding: 18px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .programs {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .programs h2 {
+            font-size: 38px;
+        }
+
+        .programs h2 span {
+            color: #7551e9;
+        }
+
+        .card {
+            display: inline-block;
+            vertical-align: top;
+            width: 250px;
+            background-color: white;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #dddddd;
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            color: #7551e9;
+        }
+
+        .card p {
+            color: #555555;
+            line-height: 1.5;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .motivation {
+            background-color: #7551e9;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .motivation h2 {
+            font-size: 35px;
+        }
+
+        .about {
+            text-align: center;
+            padding: 55px 10%;
+        }
+
+        .about p {
+            line-height: 1.8;
+            color: #555555;
+        }
+
+        .join {
+            background-color: #c4ff4d;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer span {
+            color: #c4ff4d;
+        }
+
+        @media screen and (max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text {
+                width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero img {
+                width: 100%;
+                margin-top: 25px;
+            }
+
+            .card {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FITLIFE.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="membership.html">Join Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>
+                YOUR BODY.<br>
+                YOUR RULES.<br>
+                <span>YOUR ERA.</span>
+            </h1>
+
+            <p>
+                Forget the excuses. Build your strength,
+                find your confidence and become the
+                best version of yourself.
+            </p>
+
+            <a href="membership.html" class="btn">
+                LET'S GET FIT →
+            </a>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"
+        alt="Modern gym">
+    </section>
+
+    <div class="tagline">
+        NO EXCUSES • NO LIMITS • JUST PROGRESS
+    </div>
+
+    <section class="programs">
+        <h2>FIND YOUR <span>VIBE.</span></h2>
+        <p>Different goals. Different energies. One community.</p>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61"
+            alt="Gym training">
+            <h3>01. GYM MODE</h3>
+            <p>Lift heavy, build strength and become stronger every day.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a"
+            alt="Yoga">
+            <h3>02. ZEN MODE</h3>
+            <p>Improve flexibility and give your mind some peace.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c"
+            alt="Cardio">
+            <h3>03. CARDIO MODE</h3>
+            <p>Sweat it out, improve stamina and keep your energy high.</p>
+        </div>
+    </section>
+
+    <section class="motivation">
+        <h2>BE YOUR OWN COMPETITION.</h2>
+        <p>Progress over perfection. Every single day.</p>
+        <p>Small steps today. Big changes tomorrow.</p>
+    </section>
+
+    <section class="about">
+        <h2>NOT JUST A GYM. IT'S A LIFESTYLE.</h2>
+        <p>
+            FitLife is a fitness community made for people
+            who want to feel stronger, healthier and more
+            confident. Whether you are a beginner or a
+            fitness lover, there is a place for you here.
+            No judgement. Just good energy and growth.
+        </p>
+    </section>
+
+    <section class="join">
+        <h2>READY FOR YOUR GLOW UP?</h2>
+        <p>Your fitness era starts right here.</p>
+        <a href="membership.html" class="btn">
+            JOIN THE FITLIFE FAMILY →
+        </a>
+    </section>
+
+    <footer>
+        <h2><span>FITLIFE.</span></h2>
+        <p>Move Different. Feel Different. Live Different.</p>
+        <p>© 2026 FitLife. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

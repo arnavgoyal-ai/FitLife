@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitLife - Contact Us</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5ed;
+            color: #171717;
+        }
+
+        header {
+            background-color: #171717;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #c4ff4d;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c4ff4d;
+        }
+
+        .heading {
+            background-color: #c4ff4d;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .heading h1 {
+            font-size: 50px;
+            margin: 0;
+        }
+
+        .heading span {
+            color: #7551e9;
+        }
+
+        .contact {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 5%;
+            flex-wrap: wrap;
+        }
+
+        .info {
+            background-color: #171717;
+            color: white;
+            padding: 30px;
+            width: 280px;
+            border-radius: 20px;
+        }
+
+        .info h2 {
+            color: #c4ff4d;
+        }
+
+        .info p {
+            line-height: 2;
+        }
+
+        .form {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #dddddd;
+        }
+
+        .form h2 {
+            color: #7551e9;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        button {
+            background-color: #c4ff4d;
+            color: #171717;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #7551e9;
+            color: white;
+        }
+
+        .social {
+            background-color: #7551e9;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .social h2 {
+            font-size: 30px;
+        }
+
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer span {
+            color: #c4ff4d;
+        }
+
+        @media screen and (max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .heading h1 {
+                font-size: 38px;
+            }
+
+            .info, .form {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FITLIFE.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="membership.html">Join Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="heading">
+        <h1>LET'S <span>CONNECT.</span></h1>
+        <p>Have questions? We would love to hear from you!</p>
+    </section>
+
+    <section class="contact">
+
+        <div class="info">
+
+            <h2>GET IN TOUCH!</h2>
+
+            <p>
+                Have questions about our programs
+                or membership plans? Contact us.
+            </p>
+
+            <h3>ADDRESS</h3>
+            <p>FitLife Fitness Club<br>Chandigarh, India</p>
+
+            <h3>EMAIL</h3>
+            <p>fitlife@gmail.com</p>
+
+            <h3>PHONE</h3>
+            <p>+91 9689000034</p>
+
+            <h3>WORKING HOURS</h3>
+            <p>
+                Monday - Saturday<br>
+                6:00 AM - 10:00 PM
+            </p>
+
+        </div>
+
+        <div class="form">
+
+            <h2>SEND US A MESSAGE</h2>
+
+            <form action="#" method="post">
+
+                <label>Your Name</label>
+
+                <input type="text"
+                placeholder="Enter your name" required>
+
+                <label>Your Email</label>
+
+                <input type="email"
+                placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+
+                <input type="tel"
+                placeholder="Enter your phone number">
+
+                <label>Your Message</label>
+
+                <textarea placeholder="Write your message here"></textarea>
+
+                <button type="submit">SEND MESSAGE →</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="social">
+        <h2>STAY CONNECTED!</h2>
+        <p>Follow your fitness journey with FitLife.</p>
+        <p>Instagram | Facebook | YouTube</p>
+    </section>
+
+    <footer>
+        <h2><span>FITLIFE.</span></h2>
+        <p>Move Different. Feel Different. Live Different.</p>
+        <p>© 2026 FitLife. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

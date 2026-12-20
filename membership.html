@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitLife - Membership</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5ed;
+            color: #171717;
+        }
+
+        header {
+            background-color: #171717;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #c4ff4d;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c4ff4d;
+        }
+
+        .heading {
+            background-color: #c4ff4d;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .heading h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        .heading span {
+            color: #7551e9;
+        }
+
+        .plans {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .plan {
+            display: inline-block;
+            vertical-align: top;
+            background-color: white;
+            width: 240px;
+            margin: 15px;
+            padding: 25px 15px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #dddddd;
+            transition: 0.3s;
+        }
+
+        .plan:hover {
+            transform: translateY(-10px);
+        }
+
+        .plan h2 {
+            color: #7551e9;
+        }
+
+        .price {
+            font-size: 35px;
+            font-weight: bold;
+            color: #171717;
+        }
+
+        .plan p {
+            line-height: 1.8;
+            color: #555555;
+        }
+
+        .plan ul {
+            list-style-type: none;
+            padding: 0;
+            line-height: 2.2;
+        }
+
+        .plan li {
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #c4ff4d;
+            color: #171717;
+            padding: 12px 22px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #7551e9;
+            color: white;
+        }
+
+        .popular {
+            background-color: #171717;
+            color: white;
+        }
+
+        .popular h2,
+        .popular .price {
+            color: #c4ff4d;
+        }
+
+        .popular p {
+            color: #dddddd;
+        }
+
+        .popular li {
+            border-color: #444444;
+        }
+
+        .offer {
+            background-color: #7551e9;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer span {
+            color: #c4ff4d;
+        }
+
+        @media screen and (max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .heading h1 {
+                font-size: 36px;
+            }
+
+            .plan {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FITLIFE.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="membership.html">Join Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="heading">
+        <h1>CHOOSE YOUR <span>PLAN.</span></h1>
+        <p>Invest in yourself. Your future self will thank you.</p>
+    </section>
+
+    <section class="plans">
+
+        <h2>OUR MEMBERSHIP PLANS</h2>
+        <p>Find a plan that matches your fitness goals.</p>
+
+        <div class="plan">
+            <h2>STARTER</h2>
+
+            <p class="price">₹999</p>
+            <p>Per Month</p>
+
+            <ul>
+                <li>Gym Access</li>
+                <li>Basic Equipment</li>
+                <li>Locker Facility</li>
+                <li>Group Workouts</li>
+            </ul>
+
+            <a href="contact.html" class="btn">JOIN NOW</a>
+        </div>
+
+        <div class="plan popular">
+            <h2>POPULAR</h2>
+
+            <p class="price">₹1499</p>
+            <p>Per Month</p>
+
+            <ul>
+                <li>All Starter Benefits</li>
+                <li>Personal Guidance</li>
+                <li>Yoga Sessions</li>
+                <li>Cardio Training</li>
+            </ul>
+
+            <a href="contact.html" class="btn">JOIN NOW</a>
+        </div>
+
+        <div class="plan">
+            <h2>PREMIUM</h2>
+
+            <p class="price">₹2499</p>
+            <p>Per Month</p>
+
+            <ul>
+                <li>All Popular Benefits</li>
+                <li>Personal Trainer</li>
+                <li>Special Fitness Plan</li>
+                <li>Priority Access</li>
+            </ul>
+
+            <a href="contact.html" class="btn">JOIN NOW</a>
+        </div>
+
+    </section>
+
+    <section class="offer">
+        <h2>YOUR FITNESS ERA STARTS NOW!</h2>
+        <p>Choose your membership and take the first step.</p>
+    </section>
+
+    <footer>
+        <h2><span>FITLIFE.</span></h2>
+        <p>Move Different. Feel Different. Live Different.</p>
+        <p>© 2026 FitLife. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
